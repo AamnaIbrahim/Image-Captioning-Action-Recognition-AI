@@ -1,0 +1,9 @@
+IMPORTANT: The AI Models are larger than GitHub's 25MB limit.
+Please download 'action_model.h5' and 'caption_model.h5' from the Google Drive link below:
+
+https://drive.google.com/drive/folders/142_CXPO0uH9tfzmNH8GzMx3HAzSnfoGw?usp=sharing
+
+Instructions:
+1. Download both .h5 files.
+2. Place them in the same folder as app.py.
+3. Run 'python -m streamlit run app.py'.
